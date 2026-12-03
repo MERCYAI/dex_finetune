@@ -1,8 +1,10 @@
-# π0.5 灵巧手后训练
+# Dex Finetune · π0.5
 
 [English](./README.md) | [中文](./README_zh.md)
 
 面向 **DexJoCo 灵巧手操作**的 π0.5 LoRA 后训练，支持**六个单臂任务联合训练**、**22 维动作**和 **23 维本体状态**。由 [Baqiao Deng](https://github.com/MERCYAI) 维护。
+
+> **分支说明：**这是 Dex Finetune 的 π0.5 后训练专用分支，FastWAM 实现见 [main](https://github.com/MERCYAI/dex_finetune/tree/main)。各分支请安装独立环境。
 
 ## 主要功能
 
@@ -21,4 +23,4 @@
 
 ## 致谢
 
-基于 [DexJoCo](https://dexjoco.github.io/) 和 [OpenPI](https://github.com/Physical-Intelligence/openpi)，本仓库新增六任务数据加载与联合训练配置。保留原始 [LICENSE](./LICENSE) 和第三方声明。
+基于 [DexJoCo](https://dexjoco.github.io/) 和 [OpenPI](https://github.com/Physical-Intelligence/openpi)，本仓库新增六任务数据加载与联合训练配置。保留原始 [LICENSE](./LICENSE) 和第三方声明，OpenPI 及其他组件继续遵循各自的许可证与使用条款。
