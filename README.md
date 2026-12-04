@@ -13,6 +13,13 @@
 
 Install each branch in its **own environment**. Prepare the datasets and pretrained weights separately, then follow the corresponding guide.
 
+Clone the implementation you need into its own directory (the default branch contains FastWAM):
+
+```bash
+git clone --branch main --single-branch https://github.com/MERCYAI/dex_finetune.git dex_finetune-fastwam
+git clone --branch pi05-finetune --single-branch https://github.com/MERCYAI/dex_finetune.git dex_finetune-pi05
+```
+
 ## FastWAM Highlights
 
 - Six DexJoCo tasks with primary/wrist cameras and LeRobot v3 data support.

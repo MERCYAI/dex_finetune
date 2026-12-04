@@ -13,6 +13,13 @@
 
 各分支使用**独立环境**安装。数据集与预训练权重需单独准备，再按对应指南操作。
 
+按需将对应实现克隆到独立目录（默认分支为 FastWAM）：
+
+```bash
+git clone --branch main --single-branch https://github.com/MERCYAI/dex_finetune.git dex_finetune-fastwam
+git clone --branch pi05-finetune --single-branch https://github.com/MERCYAI/dex_finetune.git dex_finetune-pi05
+```
+
 ## FastWAM 主要功能
 
 - 支持六个 DexJoCo 任务、主视角/腕部双相机和 LeRobot v3 数据。
