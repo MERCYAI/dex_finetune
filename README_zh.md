@@ -13,7 +13,7 @@
 
 各分支使用**独立环境**安装。数据集与预训练权重需单独准备，再按对应指南操作。
 
-按需将对应实现克隆到独立目录（默认分支为 FastWAM）：
+按需选择下方对应实现；若两者都需要，请分别克隆并使用独立环境：
 
 ```bash
 git clone --branch main --single-branch https://github.com/MERCYAI/dex_finetune.git dex_finetune-fastwam
