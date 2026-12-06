@@ -13,7 +13,7 @@
 
 Install each branch in its **own environment**. Prepare the datasets and pretrained weights separately, then follow the corresponding guide.
 
-Clone the implementation you need into its own directory (the default branch contains FastWAM):
+Choose the implementation you need below; use separate checkouts and environments if you need both:
 
 ```bash
 git clone --branch main --single-branch https://github.com/MERCYAI/dex_finetune.git dex_finetune-fastwam
